@@ -1,0 +1,184 @@
+*{
+   padding: 0;
+   margin: 0;
+   
+}
+/* Instagram section */
+.instagram{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    position: fixed;
+
+}
+/* left bar */
+.left_bar{
+    width: 20%;
+    height: 100%;
+    color: black;
+    border-right: black solid 2px;
+    background-color: #f0f0f0;
+}
+.logo img{
+    width: 100px;
+    height: 60%;
+    padding-left: 30px;
+    
+}
+.tag{
+    width: 45%;
+    height: 100%;
+   margin-left: 40px;
+   
+}
+.text li{
+    list-style: none;
+   color: black;
+}
+.text li a{
+    text-decoration: none;
+    color: black;
+}
+/* post content */
+
+.post_section{
+    width: 58%;
+    height: 100%;
+    
+  
+   
+}
+.story{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    
+}
+.profile .img img{
+   width: 80px;
+  height: 80px;
+  margin: 10px 10px 0px 15px;
+  border-radius: 50%;
+  display: inline-block;
+  background-image: conic-gradient(red, yellow, green, cyan, blue, magenta, red);
+  padding: 2px;
+  object-fit: cover;
+}
+.profile p{
+    text-align: center;
+    color: black;
+}
+.post{
+    width: 100%;
+    height: 85%;
+}
+.main_post{
+    width: 85%;
+    height: 85%;
+    margin: 40px 40px 90px 45px;
+    
+}
+
+.main_post .bar{
+    width: 100%;
+    height: 10%;
+    
+}
+.bar img{
+    width: 45px;
+    height: 45px;
+    margin: 4px 10px 0px 15px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.bar {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+.bar p{
+    color: black;
+    margin-top: 4%;
+    font-size: 16px;
+    font-weight: bold;
+}  
+.post_img .icon{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.icon .second{
+    width: 20px;
+    height: 20px;
+    margin-left: 70%;
+}
+.main_post .post_img img{
+    width: 90%;
+    height: 90%;
+    margin-top: 10px;
+    object-fit: cover;
+    border-radius: 50px;
+}
+
+/* suggestion section */
+.suggestion_section{
+    display: flex;
+    width: 25%;
+    height: 100%;
+    border-left: rgb(193, 180, 180) 2px solid;
+    
+    
+}
+.suggestion_section .account img{
+    height:50px;
+    width: 50px;
+    border-radius: 100px;
+    margin: 20px 3px 5px 20px;
+    display: block;
+}
+.account p{
+    display: inline-inline;
+    margin:10px 3px 5px 20px ;
+}
+.text1{
+     display: flex;
+    align-items: flex-start;
+}
+.text1 p{
+    color: black;
+    margin-top: 20%;
+    font-size: 16px;
+    font-weight: bold;
+}
+.text1 .switch{
+    color: rgb(219, 9, 61);
+
+}
+.text2{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 10px 0px 0px 20px; 
+}
+.text2 .lite{
+    color: rgb(145, 143, 143);
+}
+.st{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.follower{
+    display: flex;
+    display: block;
+    width: 90%;
+    height: 60%;
+    margin: 0 0 0 20px;
+}
+.follower .user{
+    color: black;
+    object-fit: contain;
+    margin: 5px 3px 1px 3px;
+}  
